@@ -61,7 +61,7 @@ Hãy đóng vai một lập trình viên Android chuyên nghiệp. Hãy tạo m�
 - Kèm theo file README.md viết bằng tiếng Việt giới thiệu đầy đủ về tên ứng dụng, ý tưởng, chức năng chính, công nghệ sử dụng và thông tin tác giả ở trên.
 - Không sử dụng thư viện ngoài không cần thiết hoặc file ảnh bitmap để đảm bảo có thể build APK ngay trên Android Studio mà không lỗi.
 ```
-
+<img src="images/01-y-tuong-prompt.png" width="600">
 
 ---
 
