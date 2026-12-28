@@ -22,6 +22,10 @@ Em chọn xây dựng ứng dụng **PolyDice - Tung Xúc Xắc Đa Diện** ph�
 * **Chức năng & Luật chơi:** Chọn loại xúc xắc nào thì sinh số ngẫu nhiên từ `1` đến số mặt đó. Có hiệu ứng xoay/nảy nhẹ khi tung, ghi nhớ màu sắc riêng cho từng loại xúc xắc, thông báo đặc biệt khi ra số lớn nhất (*Tuyệt đối! (Max)*) hoặc số `1` (*Xui quá! (1)*), và tự động lưu lịch sử 5 lượt gần nhất.
 * **Yêu cầu kỹ thuật:** Sử dụng Kotlin và XML Views thuần (Custom View vẽ bằng Canvas) để không phụ thuộc thư viện ngoài phức tạp, dễ biên dịch APK bằng Android Studio.
 
+> *Xây dựng ý tưởng và tinh chỉnh Prompt qua AI.*
+
+<img width="1920" height="1080" alt="1  xây dựng ý tưởng từ ai" src="https://github.com/user-attachments/assets/79ea8302-6676-4d22-8586-93639ac38a9e" />
+
 ### 1.2. Quá trình trao đổi với AI và Prompt cuối cùng
 Sau khi trao đổi để bổ sung thêm các loại xúc xắc đa diện (ngoài D6), yêu cầu khắc số trực tiếp lên bề mặt hình khối và tính năng tùy chỉnh màu sắc, em chốt được **Prompt hoàn chỉnh** dùng cho Google AI Studio:
 
@@ -61,7 +65,9 @@ Hãy đóng vai một lập trình viên Android chuyên nghiệp. Hãy tạo m�
 - Kèm theo file README.md viết bằng tiếng Việt giới thiệu đầy đủ về tên ứng dụng, ý tưởng, chức năng chính, công nghệ sử dụng và thông tin tác giả ở trên.
 - Không sử dụng thư viện ngoài không cần thiết hoặc file ảnh bitmap để đảm bảo có thể build APK ngay trên Android Studio mà không lỗi.
 ```
-<img src="images/01-y-tuong-prompt.png" width="600">
+> *Prompt ý tưởng qua AI.*
+
+<img width="1920" height="1080" alt="2  prompt ý tưởng" src="https://github.com/user-attachments/assets/95d1b1ad-0c7d-4cc4-bc6f-b9527e8675b4" />
 
 ---
 
@@ -70,25 +76,49 @@ Hãy đóng vai một lập trình viên Android chuyên nghiệp. Hãy tạo m�
 ### 2.1. Sinh mã nguồn bằng Google AI Studio
 Dán prompt đã tinh chỉnh vào Google AI Studio để sinh toàn bộ mã nguồn dự án Android Studio (`MainActivity.kt`, `AboutActivity.kt`, `PolyDiceView.kt`, `DiceType.kt`, các file layout XML, cấu hình Gradle) cùng file `README.md`.
 
-<img src="images/02-aistudio-sinh-code.png" width="600">
+> *Mã nguồn mà AI Studio đã sinh ra.*
+
+<img width="1920" height="1080" alt="2  danh sách file mà AI Studio đã sinh ra" src="https://github.com/user-attachments/assets/725275f9-e13c-45b5-a74e-0fd071fc9393" />
 
 ### 2.2. Push mã nguồn lên GitHub
 Khởi tạo Git tại thư mục dự án, tạo repository `bai_tap2_ptudttbdd_DAO_TUAN_HUNG` ở chế độ **Public** trên tài khoản `k235480106032-DTHung`, sau đó thực hiện commit và push toàn bộ mã nguồn, `README.md`, `nhatky.md` và thư mục `images/` lên GitHub.
 
-<img src="images/03-push-github.png" width="600">
+> *Repository cùng với bộ mã nguồn, `README.md`, `nhatky.md` và thư mục `images/`.*
+
+<img width="1920" height="1080" alt="2  Giao diện repo GitHub ở chế độ Public đã có đầy đủ mã nguồn" src="https://github.com/user-attachments/assets/1e90f704-e2d8-4f4b-8868-626f3bbed02a" />
 
 ---
 
 ## Bước 3. Clone về Android Studio và Biên dịch APK
 
-Clone repository từ GitHub về máy bằng Android Studio, mở đúng thư mục con `PolyDice/` để Gradle đồng bộ (Gradle Sync). Sau khi Sync hoàn tất không có lỗi, tiến hành biên dịch ứng dụng qua menu **Build -> Generate App Bundles or APKs -> Generate APKs** và xuất thành công file `app-debug.apk`.
+Clone repository từ GitHub về máy bằng Android Studio, mở đúng thư mục con `PolyDice/` để Gradle đồng bộ (Gradle Sync). 
 
-<img src="images/04-android-studio-build.png" width="600">
+> *Repository lấy từ GitHub về máy bằng Android Studio.*
+
+<img width="1920" height="1080" alt="5  đồng bộ Gradle Sync" src="https://github.com/user-attachments/assets/9a013c56-35ac-4d4b-acf9-7af5e3ee1b0b" />
+
+Sau khi Sync hoàn tất không có lỗi, tiến hành biên dịch ứng dụng qua menu **Build -> Generate App Bundles or APKs -> Generate APKs** và xuất thành công file `app-debug.apk`.
+
+> *Đã xuất thành công file `app-debug.apk.*
+
+<img width="1920" height="1080" alt="7  đã build hoàn thành" src="https://github.com/user-attachments/assets/627dc01e-afac-4e88-916a-c87ae0be92ac" />
 
 ---
 
 ## Bước 4. Chạy thử ứng dụng
 
-Chạy thử nghiệm ứng dụng **PolyDice** trên máy ảo Android Emulator (`Medium Phone API 37.0`). Kiểm tra các tính năng: chuyển đổi giữa 6 loại xúc xắc (`D4` đến `D20`), đổi màu sắc từng viên xúc xắc, bấm nút **LẮC XÚC XẮC**, kiểm tra lịch sử và chuyển sang trang **Thông tin tác giả (`AboutActivity`)**.
+Chạy thử nghiệm ứng dụng **PolyDice** trên máy ảo Android Emulator (`Medium Phone API 37.0`), và trên máy điện thoại thật. Kiểm tra các tính năng: chuyển đổi giữa 6 loại xúc xắc (`D4` đến `D20`), đổi màu sắc từng viên xúc xắc, bấm nút **LẮC XÚC XẮC**, kiểm tra lịch sử và chuyển sang trang **Thông tin tác giả (`AboutActivity`)**.
 
-<img src="images/05-app-chay-tren-dien-thoai.png" width="600">
+> *Ứng dụng chạy trên máy ảo.*
+
+<img width="1920" height="1080" alt="1  chạy app xúc xắc " src="https://github.com/user-attachments/assets/bc49d07c-b409-48f8-a113-94d13a306195" />
+
+<img width="1920" height="1080" alt="2  thông tin tác giả" src="https://github.com/user-attachments/assets/074dd459-d02a-4377-a49b-6795231a0975" />
+
+> *Ứng dụng chạy trên máy điện thoại thật.*
+
+<img width="870" height="1884" alt="1  cài ứng dụng trên máy thật" src="https://github.com/user-attachments/assets/a1c6be8c-6966-43a9-97af-b277d9e8f84c" />
+
+<img width="870" height="1884" alt="2  ứng dụng xúc xắc" src="https://github.com/user-attachments/assets/71d7fcc0-7def-4ec2-9a22-5a7e7a3ec957" />
+
+<img width="870" height="1884" alt="3  thông tin tác giả" src="https://github.com/user-attachments/assets/c7b99bb3-e69c-41ff-946e-5488582eccce" />
