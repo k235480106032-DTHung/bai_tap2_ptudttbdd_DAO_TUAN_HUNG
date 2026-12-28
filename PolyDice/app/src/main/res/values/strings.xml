@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PolyDice - Tung Xúc Xắc Đa Diện</string>
+    <string name="toolbar_title_main">PolyDice</string>
+    <string name="toolbar_title_about">Thông tin ứng dụng</string>
+
+    <string name="menu_about">Thông tin</string>
+    <string name="label_select_dice">Chọn loại xúc xắc</string>
+
+    <string name="dice_d4">D4</string>
+    <string name="dice_d6">D6</string>
+    <string name="dice_d8">D8</string>
+    <string name="dice_d10">D10</string>
+    <string name="dice_d12">D12</string>
+    <string name="dice_d20">D20</string>
+
+    <string name="btn_roll_dice">LẮC XÚC XẮC</string>
+    <string name="msg_roll_max">Tuyệt đối! (Max)</string>
+    <string name="msg_roll_min">Xui quá! (1)</string>
+
+    <string name="label_history">Lịch sử 5 lần gần nhất</string>
+    <string name="btn_clear_history">Xóa lịch sử</string>
+    <string name="history_empty">Chưa có lượt tung nào.</string>
+
+    <string name="about_project_title">Giới thiệu dự án</string>
+    <string name="about_project_desc">Ứng dụng hỗ trợ tung xúc xắc đa diện (D4, D6, D8, D10, D12, D20) có thể tùy chỉnh màu sắc từng viên xúc xắc, được xây dựng theo quy trình Vibe Coding bằng Google AI Studio.</string>
+
+    <string name="about_author_title">Thông tin tác giả</string>
+    <string name="author_name">Họ và tên: Đào Tuấn Hưng</string>
+    <string name="author_student_id">Mã sinh viên: K235480106032</string>
+    <string name="author_class">Lớp: 59KMT.KTP</string>
+    <string name="author_course">Học phần: Phát triển ứng dụng trên thiết bị di động (Android) - Mã TEE0419</string>
+
+    <string name="btn_back">Quay lại</string>
+
+    <string name="cd_dice_view">Hình minh họa xúc xắc đa diện</string>
+    <string name="cd_color_red">Chọn màu đỏ</string>
+    <string name="cd_color_blue">Chọn màu xanh dương</string>
+    <string name="cd_color_green">Chọn màu xanh lá</string>
+    <string name="cd_color_orange">Chọn màu cam</string>
+    <string name="cd_color_purple">Chọn màu tím</string>
+    <string name="cd_color_gray">Chọn màu xám đen</string>
+</resources>
